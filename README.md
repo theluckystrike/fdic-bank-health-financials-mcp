@@ -70,12 +70,6 @@ node dist/stdio.js
 - "Compare the last 4 quarters of Call Report financials for FDIC CERT 628."
 - "Find FDIC-insured Chase branches in ZIP code 10017."
 
-## Upgrade and Commercial Services
-
-- **Zovo Pro MCP Bundle ($39 lifetime):** Unlock the full commercial MCP server collection at [mcp.zovo.one/bundle](https://mcp.zovo.one/bundle?src=sat.fdic-bank-health-financials-mcp).
-- **Custom MCP Audit and Build Services:** Need a custom internal MCP server, fintech compliance integration, or security audit? See [mcpstamp.com/services](https://www.mcpstamp.com/services/?src=sat.fdic-bank-health-financials-mcp).
-- **More Free MCP Servers:** Browse the full directory at [mcpstamp.com/free-servers](https://www.mcpstamp.com/free-servers/?utm_source=mcp&utm_medium=fdic-bank-health-financials-mcp).
-
 ## Data Sources
 
 See [DATA_SOURCES.md](DATA_SOURCES.md). All data comes directly from the official public FDIC BankFind Suite API (`https://api.fdic.gov/banks/`).
@@ -83,3 +77,12 @@ See [DATA_SOURCES.md](DATA_SOURCES.md). All data comes directly from the officia
 ## License
 
 MIT
+
+## More MCP Servers and Readiness Check
+
+This server is part of the public MCP directory maintained by MCPStamp and Zovo.
+
+- [Live server page and setup guide](https://www.mcpstamp.com/free-servers/fdic-bank-health-financials-mcp/) with hosted endpoint details and examples for this repo.
+- [Free MCP readiness checker](https://www.mcpstamp.com/check/) to score any MCP server for Claude, ChatGPT, and registry submission.
+- [MCP Readiness Audit ($490)](https://www.mcpstamp.com/services/#audit) for teams shipping a production server who want a hands-on security, schema, and store review.
+- [Zovo Pro MCP Bundle ($39 one-time)](https://mcp.zovo.one/buy/bundle?src=gh.fdic-bank-health-financials-mcp) with hosted commercial servers and priority endpoints.
